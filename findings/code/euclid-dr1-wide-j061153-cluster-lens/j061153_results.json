@@ -1,0 +1,209 @@
+{
+  "target": {
+    "jname": "J061153.73-352751.36",
+    "euclid_mer_object_id": "-929738624354642680",
+    "tile_index": 102035035,
+    "ra_deg": 92.97386240941283,
+    "dec_deg": -35.4642680089569,
+    "phz_median": 0.52,
+    "n_red_20": 2,
+    "n_red_30": 2,
+    "bcg_sersic_vis_mag": 19.431,
+    "bcg_sersic_h_mag": 17.415,
+    "bcg_sersic_vis_minus_h": 2.016
+  },
+  "arc_detection": {
+    "r_arcsec": 3.15,
+    "x_rel_arcsec": -1.44,
+    "y_rel_arcsec": 2.8,
+    "axis_ratio_ab": 3.31,
+    "tangential_alignment_dtheta_deg": 7.3,
+    "azimuthal_span_deg": 54.9,
+    "curvature_ratio": 0.964,
+    "vis_snr": 255.7,
+    "area_px": 328,
+    "delta_vis_minus_h_vs_bcg": -0.936
+  },
+  "photometry_4band_psf_matched": {
+    "bcg": {
+      "npix": 437,
+      "mags": {
+        "VIS": 20.014,
+        "NIR_Y": 18.886,
+        "NIR_J": 18.529,
+        "NIR_H": 18.149
+      },
+      "errs": {
+        "VIS": 0.001,
+        "NIR_Y": 0.001,
+        "NIR_J": 0.0,
+        "NIR_H": 0.001
+      },
+      "colors": {
+        "VIS-Y": 1.128,
+        "VIS-Y_err": 0.001,
+        "VIS-J": 1.485,
+        "VIS-J_err": 0.001,
+        "VIS-H": 1.865,
+        "VIS-H_err": 0.001,
+        "Y-J": 0.357,
+        "Y-J_err": 0.001,
+        "J-H": 0.38,
+        "J-H_err": 0.001
+      }
+    },
+    "primary_blue_arc_cid22": {
+      "cid": 22,
+      "area": 328,
+      "r_arcsec": 3.14,
+      "x_rel": -1.44,
+      "y_rel": 2.79,
+      "phi_deg": 117.2,
+      "vis_snr": 255.7,
+      "phot": {
+        "npix": 328,
+        "mags": {
+          "VIS": 22.059,
+          "NIR_Y": 21.34,
+          "NIR_J": 21.131,
+          "NIR_H": 21.13
+        },
+        "errs": {
+          "VIS": 0.003,
+          "NIR_Y": 0.008,
+          "NIR_J": 0.0,
+          "NIR_H": 0.008
+        },
+        "colors": {
+          "VIS-Y": 0.719,
+          "VIS-Y_err": 0.009,
+          "VIS-J": 0.928,
+          "VIS-J_err": 0.003,
+          "VIS-H": 0.929,
+          "VIS-H_err": 0.009,
+          "Y-J": 0.209,
+          "Y-J_err": 0.008,
+          "J-H": 0.001,
+          "J-H_err": 0.008
+        }
+      }
+    },
+    "red_members": [
+      {
+        "object_id": "-929750600354625798",
+        "dx": 3.51,
+        "dy": 6.08,
+        "r": 7.02,
+        "mag_h": 18.74,
+        "mag_vis": 20.48,
+        "vh": 1.73,
+        "z": 0.49
+      },
+      {
+        "object_id": "-929752111354651337",
+        "dx": 3.95,
+        "dy": -3.12,
+        "r": 5.04,
+        "mag_h": 18.89,
+        "mag_vis": 20.61,
+        "vh": 1.72,
+        "z": 0.7
+      },
+      {
+        "object_id": "-929732413354659254",
+        "dx": -1.82,
+        "dy": -5.97,
+        "r": 6.24,
+        "mag_h": 20.68,
+        "mag_vis": 22.07,
+        "vh": 1.39,
+        "z": 1.11
+      },
+      {
+        "object_id": "-929708448354639870",
+        "dx": -8.85,
+        "dy": 1.01,
+        "r": 8.91,
+        "mag_h": 21.4,
+        "mag_vis": 25.13,
+        "vh": 3.73,
+        "z": 1.78
+      }
+    ]
+  },
+  "lenstronomy_falsification_duel": {
+    "n_pix": 5466,
+    "n_pert_red_members_sis": 3,
+    "pert_theta_E_arcsec": [
+      0.547,
+      0.246,
+      0.366
+    ],
+    "theta_E_arcsec": 1.71,
+    "lens_ellipticity_e": 0.468,
+    "external_shear": 0.068,
+    "total_magnification_mu": 10.51,
+    "models": {
+      "H0_disk": {
+        "k": 6,
+        "chi2": 8714.7,
+        "chi2_nu": 1.596,
+        "bic": 8766.3,
+        "dbic_H1_vs_null": 1540.4
+      },
+      "H0_2disks": {
+        "k": 12,
+        "chi2": 8209.5,
+        "chi2_nu": 1.505,
+        "bic": 8312.8,
+        "dbic_H1_vs_null": 1086.9
+      },
+      "H1_cluster": {
+        "k": 16,
+        "chi2": 7088.2,
+        "chi2_nu": 1.301,
+        "bic": 7225.9,
+        "dbic_H1_vs_null": 0.0
+      }
+    },
+    "opposite_sector_counter_image": {
+      "predicted_peak_sigma": 0.0,
+      "observed_peak_sigma": 12.0,
+      "note": "H1_cluster predicts no bright opposite counter-image (0 sigma); observed peak (12 sigma) is in the opposite 130-deg sector without a confirmed model-matched counter-image."
+    }
+  },
+  "novelty_vetting": {
+    "nearest_known_lens_arcsec": 435.6,
+    "vizier_strong_lens_hits_13_major_catalogs": [],
+    "vizier_all_lens_keyword_hits": [],
+    "ned_30arcsec": [
+      {
+        "name": "WISEA J061153.77-352751.4",
+        "type": "IrS",
+        "z": ""
+      },
+      {
+        "name": "WISEA J061153.81-352807.0",
+        "type": "IrS",
+        "z": ""
+      },
+      {
+        "name": "WISEA J061155.25-352803.0",
+        "type": "IrS",
+        "z": ""
+      },
+      {
+        "name": "WISEA J061151.62-352759.9",
+        "type": "IrS",
+        "z": ""
+      },
+      {
+        "name": "WISEA J061154.60-352818.5",
+        "type": "IrS",
+        "z": ""
+      }
+    ],
+    "ads_hits": [],
+    "simbad_status": "CDS SIMBAD TAP returned HTTP 404/timeout during automated check; checked via Skydex CI checker as well."
+  }
+}
