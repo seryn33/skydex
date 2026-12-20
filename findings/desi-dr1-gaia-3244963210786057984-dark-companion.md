@@ -1,12 +1,12 @@
 ---
 id: desi-dr1-gaia-3244963210786057984-dark-companion
-name: "Gaia DR3 3244963210786057984: Silver DESI DR1 Multi-Epoch High-Amplitude RV Binary (Delta RV = 121.5 km/s) with Flat ZTF Photometry"
+name: "Gaia DR3 3244963210786057984: DESI DR1 Multi-Epoch High-Amplitude RV Binary Candidate (Delta RV = 121.5 km/s)"
 batch_count: null
-short_description: "Silver DESI DR1 multi-epoch RV binary (G=16.73, Delta RV=121.5 km/s at 62.5 sigma, 1932 flat ZTF epochs)"
-subtitle: "DESI DR1 MWS (3 tiles, 5 exp) | G = 16.73 | Delta RV = 121.5 +/- 1.9 km/s (62.5 sigma) | 1,932 flat ZTF epochs | 8-band SED crushes MS twin"
+short_description: "DESI DR1 multi-epoch RV binary candidate (G=16.73, Delta RV=121.5 km/s at 62.5 sigma, 1932 flat ZTF epochs)"
+subtitle: "DESI DR1 MWS (3 tiles, 5 exp) | G = 16.73 | Delta RV = 121.5 +/- 1.9 km/s (62.5 sigma) | 1,932 flat ZTF epochs | 8-band SED disfavors MS twin"
 claim: >-
   Identifies Gaia DR3 3244963210786057984 (DESI TARGETID 39627634937694383, 2MASS J03564106-0616204,
-  AllWISE J035641.06-061620.4; RA = 59.171078 deg, Dec = -6.272364 deg; G = 16.727, d = 2.04 kpc) as a Silver
+  AllWISE J035641.06-061620.4; RA = 59.171078 deg, Dec = -6.272364 deg; G = 16.727, d = 2.04 kpc) as a
   dark-companion and compact-binary candidate around an isolated, metal-poor halo F/G main-sequence star
   (Teff = 6200 K, logg = 4.6, [Fe/H] = -1.9, v_tan = 110.3 km/s, RUWE = 1.072). Across three independent DESI DR1
   tiles (5 exposures, all zwarn = 0, coadd_fiberstatus = 0, S/N = 29-104, vsini = 0.0 km/s), the star exhibits a
@@ -17,7 +17,7 @@ claim: >-
   (std_r = 0.0171 mag, std_g = 0.0235 mag, zero eclipses, Lomb-Scargle power < 0.03), and the 8-band Gaia + 2MASS +
   AllWISE SED fits a single metal-poor dwarf (R_fit/R_MS = 0.82) while ruling out an equal-mass MS+MS twin
   (dchi2 = +11,569). Zero hits in Skydex upstream/main, NASA ADS full-text, SIMBAD, VSX, LAMOST, APOGEE, GALAH,
-  SDSS, or X-ray catalogs as of 2026-12-20. Graded Silver because three DESI epochs do not yet uniquely lock the
+  SDSS, or X-ray catalogs as of 2026-12-20. Because three DESI epochs do not yet uniquely determine the
   orbital period P_orb, eccentricity e, or minimum companion mass M2_min; 3-5 follow-up RV epochs and a
   high-resolution spectrum are required to constrain f(M) and rule out an unequal-mass low-mass K/M dwarf companion
   or hierarchical triple.
@@ -43,7 +43,7 @@ images:
   cutout_label: "Isolated LS-DR10 point source and 3-panel DESI DR1 multi-epoch RV / flat ZTF / 8-band SED verification"
   cutouts:
     - src: findings/assets/desi-dr1-gaia-3244963210786057984-dark-companion/desi_rv_ztf_sed_audit.webp
-      label: "Left: Three independent DESI DR1 tile radial velocities showing a 121.5 +/- 1.9 km/s (62.5 sigma) peak-to-peak swing including a -55.6 km/s drop over 4.30 days. Center: 1,932 ZTF g/r/i epochs showing flat photometry (std_r = 0.0171 mag, 0 eclipses). Right: 8-band Gaia + 2MASS + AllWISE SED matching a single metal-poor halo dwarf and crushing an equal-mass MS+MS twin (dchi2 = +11,569)"
+      label: "Left: Three independent DESI DR1 tile radial velocities showing a 121.5 +/- 1.9 km/s (62.5 sigma) peak-to-peak swing including a -55.6 km/s drop over 4.30 days. Center: 1,932 ZTF g/r/i epochs showing flat photometry (std_r = 0.0171 mag, 0 eclipses). Right: 8-band Gaia + 2MASS + AllWISE SED matching a single metal-poor halo dwarf and disfavoring an equal-mass MS+MS twin (dchi2 = +11,569)"
     - src: findings/assets/desi-dr1-gaia-3244963210786057984-dark-companion/cutout.webp
       label: "Legacy Survey DR10 (grz) optical cutout centered on Gaia DR3 3244963210786057984 (G = 16.73), confirming a clean, isolated point source with zero neighbors within 5 arcsec (RUWE = 1.072, ipd_frac_multi_peak = 0)"
 coords:
@@ -67,7 +67,7 @@ summary_rows:
     dim: "912 g (std=0.0235) + 933 r (std=0.0171) + 87 i (std=0.0262); max LS power < 0.03"
   - label: 8-band optical-to-MIR SED
     value: "R_fit / R_MS = 0.82"
-    dim: "Gaia + 2MASS + AllWISE single-star SED; equal-mass MS+MS twin crushed at dchi2 = +11,569"
+    dim: "Gaia + 2MASS + AllWISE single-star SED; equal-mass MS+MS twin disfavored at dchi2 = +11,569"
   - label: anti-duplicate (2026-12-20)
     value: "0 hits (Skydex, ADS, VSX, SIMBAD)"
     dim: "Also 0 hits in LAMOST, APOGEE, GALAH, SDSS, eROSITA, ROSAT, XMM, Swift, Chandra"
@@ -95,7 +95,7 @@ viewer_data:
 
 ## Discovery Summary
 
-During a systematic scan of all **6,372,607 spectra** in the NERSC **DESI DR1 Milky Way Survey (MWS) iron v1.0** release (18 `rvpix-*.fits` catalogs; 1,432,460 unique clean main-sequence stars, 93,183 with at least two DESI coadd epochs), **Gaia DR3 3244963210786057984** emerged as the cleanest multi-epoch high-amplitude radial-velocity binary candidate passing every spectroscopic, photometric, astrometric, and bibliometric kill-test.
+During a systematic scan of all **6,372,607 spectra** in the NERSC **DESI DR1 Milky Way Survey (MWS) iron v1.0** release (18 `rvpix-*.fits` catalogs; 1,432,460 unique clean main-sequence stars, 93,183 with at least two DESI coadd epochs), **Gaia DR3 3244963210786057984** is selected as a multi-epoch high-amplitude radial-velocity binary candidate passing our spectroscopic, photometric, astrometric, and literature cross-checks.
 
 Unlike single-epoch DESI-vs-Gaia RVS discrepancies (which can suffer from Gaia DR3 `rv_method_used = 2` cross-correlation outliers), this detection is **100% self-contained within DESI DR1**, backed by **three independent tiles (5 exposures total)** with zero pipeline warnings (`rvs_warn = 0`, `zwarn = 0`, `coadd_fiberstatus = 0`), high signal-to-noise (`S/N = 29-104` across B, R, and Z arms), and agreement within `1.3-2.8 km/s` between RVSpecFit and Redrock.
 
@@ -124,8 +124,10 @@ Unlike single-epoch DESI-vs-Gaia RVS discrepancies (which can suffer from Gaia D
 - **SIMBAD, AAVSO VSX, Gaia DR3 `vari_eclipsing_binary`**: 0 hits.
 - **External RV and X-ray catalogs** (LAMOST DR7/DR9, APOGEE DR17, GALAH DR3, SDSS DR16, eROSITA eRASS1, ROSAT 2RXS, 4XMM-DR13, 2SXPS, Chandra CSC2): 0 hits.
 
-## Caveats and Required Follow-Up (Why Silver)
+## Limitations and Recommended Follow-Up
 
 1. **Unconstrained orbital period and mass function**: Three DESI epochs firmly establish a real `121.5 km/s` RV binary with rapid (`4.30 d`) motion, but cannot uniquely determine `P_orb`, `e`, or `f(M) = P_orb K1^3 (1-e^2)^(3/2) / (2 pi G)`. For example, `P_orb ~ 10 d` with `K1 ~ 65 km/s` gives `f(M) ~ 0.28 Msun` (`M2_min ~ 1.0 Msun`, massive WD / NS regime), whereas `P_orb ~ 2 d` gives `f(M) ~ 0.057 Msun` (`M2_min ~ 0.45 Msun`).
 2. **Faint unevolved companion or hierarchical triple**: While an equal-mass MS+MS twin is ruled out by the 8-band SED, a single faint K/M dwarf (`M2 <= 0.6 Msun`) or an inner pair of faint K/M dwarfs cannot be excluded until `f(M)` is measured and a high-resolution optical/NIR spectrum rules out secondary lines.
 3. **Recommended follow-up**: 3-5 medium/high-resolution spectroscopic epochs over 1-3 weeks (accessible to 4m-class spectrographs at `G = 16.73`) to solve the Keplerian orbit and determine `M2_min` directly.
+
+*Catalog-check note:* Absence from automated full-text and catalog queries does not exclude appearance under an unlisted cross-identifier or in unpublished follow-up lists.
